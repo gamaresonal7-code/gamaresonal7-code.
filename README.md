@@ -1,0 +1,1 @@
+# gamaresonal7-code.
